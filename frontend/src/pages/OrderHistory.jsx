@@ -24,7 +24,7 @@ const initialHistory = [
   {
     id: 3,
     orderId: "ORD-1002",
-    customer: "Priya Verma",
+    customer: "Anjali Verma",
     previousStatus: "Pending",
     newStatus: "In Progress",
     updatedDate: "2026-11-11 11:15 AM",

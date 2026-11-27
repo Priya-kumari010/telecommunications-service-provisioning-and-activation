@@ -12,7 +12,7 @@ const initialOrders = [
   },
   {
     id: "ORD-1002",
-    customer: "Priya Verma",
+    customer: "Anjali Verma",
     plan: "Broadband 100 Mbps",
     orderDate: "2026-11-11",
     status: "In Progress",

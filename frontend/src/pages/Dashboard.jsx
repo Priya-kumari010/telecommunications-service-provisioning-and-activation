@@ -93,7 +93,7 @@ export default function Dashboard() {
             <div className="order-row">
               <div>
                 <strong>#ORD-1002</strong>
-                <span>Priya Sharma</span>
+                <span>Anjali Verma</span>
               </div>
               <span className="status-badge completed">
                 Completed

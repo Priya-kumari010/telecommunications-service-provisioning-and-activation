@@ -17,7 +17,7 @@ const initialActivations = [
     id: 2,
     activationId: "ACT-1002",
     orderId: "ORD-1002",
-    customer: "Priya Verma",
+    customer: "Anjali Verma",
     service: "Broadband 100 Mbps",
     activationDate: "2026-11-11",
     status: "In Progress",

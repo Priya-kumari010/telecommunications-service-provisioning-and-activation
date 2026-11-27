@@ -67,7 +67,7 @@ function Title({ name, desc, action }) {
   return (
     <div className="page-title">
       <div>
-        <div className="eyebrow">TELECOM OPERATIONS</div>
+        <div className="eyebrow">NEXUS TELECOM · OPERATIONS</div>
         <h1>{name}</h1>
         <p>{desc}</p>
       </div>
@@ -245,12 +245,12 @@ function Dashboard() {
   ).map(([name, value]) => ({ name, value }));
 
   const colors = [
-    "#21b58a",
-    "#6582f4",
-    "#f2b34e",
-    "#e96d7b",
-    "#9275d8",
-    "#36a6b4",
+    "#0ea5e9",
+    "#06b6d4",
+    "#10b981",
+    "#f59e0b",
+    "#8b5cf6",
+    "#ef4444",
   ];
 
   const months = [
@@ -287,9 +287,9 @@ function Dashboard() {
     return (
       <>
         <Title
-          name="Good morning, Admin"
-          desc="Telecom service operations overview."
-        />
+        name="Operations Dashboard"
+        desc="Telecom service operations overview."
+      />
         <p style={{ color: "red" }}>{error}</p>
       </>
     );
@@ -298,8 +298,8 @@ function Dashboard() {
   return (
     <>
       <Title
-        name="Good morning, Admin"
-        desc="Here's what's happening across your telecom service operations today."
+        name="Operations Dashboard"
+        desc="Real-time overview of your telecom service operations."
       />
 
       <div className="stats">
@@ -333,9 +333,9 @@ function Dashboard() {
             "green",
           ],
         ].map(([I, n, v, note, t]) => (
-          <div className="stat" key={n}>
-            <div className={`stat-icon ${t}`}>
-              <I size={19} />
+          <div className={`stat ${t}`} key={n}>
+            <div className={`stat-icon`}>
+              <I size={21} />
             </div>
             <span>{n}</span>
             <strong>{v.toLocaleString("en-IN")}</strong>
@@ -377,7 +377,7 @@ function Dashboard() {
                 />
                 <Bar
                   dataKey="orders"
-                  fill="#667cf3"
+                  fill="#0ea5e9"
                   radius={[6, 6, 0, 0]}
                 />
               </BarChart>
@@ -440,8 +440,7 @@ function Dashboard() {
       </Panel>
 
       <p className="demo-note">
-        <Wifi size={14} /> Live database data · Connected to Spring Boot
-        and MySQL.
+        <Wifi size={14} /> Live data · Connected to Spring Boot and MySQL.
       </p>
     </>
   );
@@ -1657,14 +1656,14 @@ function AuthPage({ onLogin }) {
           </div>
 
           <div>
-            <strong>TelecomPro</strong>
-            <span>Service Provisioning & Activation</span>
+            <strong>NexusTelecom</strong>
+            <span>Service Provisioning &amp; Activation</span>
           </div>
         </div>
 
         <div className="auth-heading">
           <div className="eyebrow">
-            J21 · TELECOM OPERATIONS
+            TELECOM OPERATIONS PORTAL
           </div>
 
           <h1>

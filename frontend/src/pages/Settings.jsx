@@ -16,7 +16,7 @@ export default function Settings() {
     ? JSON.parse(saved)
     : {
         name: "Admin User",
-        email: "admin@telecompro.com",
+        email: "admin@nexustelecom.in",
         phone: "9876543210",
         role: "System Administrator",
       };
@@ -175,11 +175,11 @@ export default function Settings() {
           <div className="system-info-grid">
             <div>
               <span>Application</span>
-              <strong>TelecomPro</strong>
+              <strong>NexusTelecom Portal</strong>
             </div>
             <div>
               <span>Project</span>
-              <strong>J21 - Telecom Service Provisioning</strong>
+              <strong>Telecom Service Provisioning &amp; Activation</strong>
             </div>
             <div>
               <span>Frontend</span>

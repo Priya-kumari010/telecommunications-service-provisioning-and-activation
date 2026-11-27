@@ -370,7 +370,7 @@ export default function Customers() {
                   required
                   value={formData.fullName}
                   onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
-                  placeholder="e.g. Priya Sharma"
+                  placeholder="e.g. Rahul Sharma"
                 />
               </label>
 
@@ -381,7 +381,7 @@ export default function Customers() {
                   type="email"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  placeholder="e.g. priya@gmail.com"
+                  placeholder="e.g. user@gmail.com"
                 />
               </label>
 
