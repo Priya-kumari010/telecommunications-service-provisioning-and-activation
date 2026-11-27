@@ -23,8 +23,5 @@ A web-based application designed to automate telecommunications service provisio
 - database/ – SQL scripts and ER diagram
 - docs/ – Project documentation and test reports
 
-## Project Status
-Under Development
-
 ## Academic Project
 ABES Engineering College | MCA | Academic Year 2026–2027
